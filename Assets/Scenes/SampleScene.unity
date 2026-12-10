@@ -536,7 +536,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 992eb60ad7baac74fb88aa19c88e52d5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
-  health: 0
+  health: 2
   maxHealth: 100
 --- !u!114 &130580641
 MonoBehaviour:
@@ -552,9 +552,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Damage
   player: {fileID: 1870606189}
   health: {fileID: 130580640}
-  knockbackForce: 20
+  knockbackForce: 8
   knockbackDuration: 0.2
-  lifetime: 2
 --- !u!1 &149137454
 GameObject:
   m_ObjectHideFlags: 0
@@ -862,7 +861,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
   health: 0
-  maxHealth: 16
+  maxHealth: 12
 --- !u!114 &220756975
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -877,7 +876,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Enemy_Damage
   enemy: {fileID: 220756970}
   health: {fileID: 220756974}
-  lifetime: 2
+  lifetime: 1.25
 --- !u!1 &295768692
 GameObject:
   m_ObjectHideFlags: 0

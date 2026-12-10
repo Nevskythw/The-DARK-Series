@@ -27,8 +27,9 @@ public class Enemy_Damage : MonoBehaviour
         enemy.StateMachine.ChangeState(new DamagedState(enemy, knockbackDir));
     }
 
-    void HandleDeath()
+    void HandleDeath(Vector2 sourcePosition)
     {
+        enemy.StateMachine.ChangeState(new DeathState(enemy));
         Destroy(gameObject, lifetime);
     }
 }

@@ -27,7 +27,8 @@ public class PlayerDamagedState : PlayerState
         knockbackDuration -= Time.fixedDeltaTime;
         if(knockbackDuration <= 0)
         {
-            player.rb.linearVelocity = Vector2.zero;
+            if (player.isGrounded)
+                player.rb.linearVelocity = Vector2.zero;
             player.ChangeState(player.idleState);
         }
     }

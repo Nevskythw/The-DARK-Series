@@ -9,8 +9,6 @@ public class Damage : MonoBehaviour
     public float knockbackForce = 20;
     public float knockbackDuration = .2f;
 
-    public float lifetime;
-
     private void OnEnable()
     {
         health.OnDamaged += HandleDamage;
@@ -31,8 +29,12 @@ public class Damage : MonoBehaviour
         player.ChangeState(player.damagedState);
     }
 
-    void HandleDeath()
+    void HandleDeath(Vector2 sourcePosition)
     {
+        int knockbackDir = 0;
+        knockbackDir = transform.position.x > sourcePosition.x ? 1 : -1;
 
+        player.deathState.SetParameters(knockbackDir);
+        player.ChangeState(player.deathState);
     }
 }

@@ -28,7 +28,7 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 256
   meleeRange: 0.8125
-  meleeDamage: 2
+  meleeDamage: 12
   meleeCooldown: 1.25
   knockbackDuration: 0.2
   knockbackForce: 7

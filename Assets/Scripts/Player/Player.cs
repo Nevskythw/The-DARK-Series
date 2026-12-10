@@ -11,6 +11,7 @@ public class Player : MonoBehaviour
     [NonSerialized] public PlayerJumpState jumpState;
     [NonSerialized] public PlayerMoveState moveState;
     [NonSerialized] public PlayerDamagedState damagedState;
+    [NonSerialized] public PlayerDeathState deathState;
     [NonSerialized] public PlayerRollState rollState;
     [NonSerialized] public PlayerAttackState attackState;
     [NonSerialized] public PlayerWallJumpState wallJumpState;
@@ -75,6 +76,7 @@ public class Player : MonoBehaviour
         jumpState = new PlayerJumpState(this);
         moveState = new PlayerMoveState(this);
         damagedState = new PlayerDamagedState(this);
+        deathState = new PlayerDeathState(this);
         rollState = new PlayerRollState(this);
         attackState = new PlayerAttackState(this);
         wallJumpState = new PlayerWallJumpState(this);

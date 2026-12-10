@@ -18,6 +18,10 @@ public class Enemy_Senses : MonoBehaviour
         if (!hit)
             return null;
 
+        Player player = hit.GetComponent<Player>();
+        if (player.currentState == player.deathState)
+            return null;
+
         return hit.transform;
     }
 
