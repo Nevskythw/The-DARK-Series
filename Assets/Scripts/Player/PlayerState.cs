@@ -11,6 +11,7 @@ public abstract class PlayerState
     protected bool JumpReleased { get => player.jumpReleased; set => player.jumpReleased = value; }
     protected bool RunPressed => player.runPressed;
     protected bool AttackPressed => player.attackPressed;
+    public virtual bool CanFlip => true;
     protected Vector2 MoveInput => player.moveInput;
 
     public PlayerState (Player player)

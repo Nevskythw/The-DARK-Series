@@ -601,6 +601,7 @@ GameObject:
   - component: {fileID: 220756971}
   - component: {fileID: 220756974}
   - component: {fileID: 220756973}
+  - component: {fileID: 220756975}
   m_Layer: 7
   m_Name: Hell Bot
   m_TagString: Untagged
@@ -721,7 +722,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 7513929356441813467, guid: acba5eb3e08a9aa45b1b05cce035a9ad, type: 3}
+  m_Sprite: {fileID: 7260719708428711002, guid: 618f5480a34acb24f888577ab9186839, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -742,7 +743,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 41.76, y: -8.0625, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: -1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 867175355}
@@ -828,7 +829,22 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Health
   health: 0
-  maxHealth: 10
+  maxHealth: 16
+--- !u!114 &220756975
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 220756965}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4d659c74b8cfac04aa1539d79206fab0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Enemy_Damage
+  enemy: {fileID: 220756970}
+  health: {fileID: 220756974}
+  lifetime: 2
 --- !u!1 &295768692
 GameObject:
   m_ObjectHideFlags: 0

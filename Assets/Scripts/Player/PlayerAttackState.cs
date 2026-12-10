@@ -2,6 +2,8 @@ using UnityEngine;
 
 public class PlayerAttackState : PlayerState
 {
+    public override bool CanFlip => false;
+
     public PlayerAttackState(Player player) : base(player) { }
 
     public override void Enter()

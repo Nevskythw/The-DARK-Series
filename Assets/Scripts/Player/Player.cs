@@ -95,7 +95,7 @@ public class Player : MonoBehaviour
     {
         currentState.Update();
 
-        if(!isRolling)
+        if(currentState.CanFlip)
             Flip();
 
         HandleAnimations();

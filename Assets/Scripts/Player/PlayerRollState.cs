@@ -5,6 +5,8 @@ public class PlayerRollState : PlayerState
     private float rollTimer;
     private float rollStopTimer;
 
+    public override bool CanFlip => false;
+
     public PlayerRollState (Player player) : base(player) { }
 
     public override void Enter()
