@@ -47,6 +47,8 @@ public class PlayerRollState : PlayerState
 
         if (rollTimer > 0)
             rb.linearVelocity = new Vector2(player.rollSpeed * player.facingDirection, rb.linearVelocity.y);
+        else
+            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
     }
 
     public override void Exit()

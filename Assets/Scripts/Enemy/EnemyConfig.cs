@@ -17,6 +17,7 @@ public class EnemyConfig : ScriptableObject
     public float chaseSpeed = 3;
     public float chaseRange = 5;
     public LayerMask targetLayer;
+    public float leashDistance = 3f;
 
     [Header("Attack")]
     public float meleeRange = 1.2f;

@@ -9,6 +9,13 @@ public class Enemy_Senses : MonoBehaviour
     [SerializeField] private Transform wallCheck;
     [SerializeField] private Transform attackPoint;
 
+    [Header("Patrolling Area")]
+    [SerializeField] private BoxCollider2D patrolArea;
+
+    public bool HasPatrolArea => patrolArea != null;
+    public float PatrolMinX => GetPatrolBounds().min.x;
+    public float PatrolMaxX => GetPatrolBounds().max.x;
+
     public bool IsAtCliff() => !Physics2D.Raycast(groundCheck.position, Vector2.down, config.groundCheckDistance, config.groundLayer);
     public bool IsHittingWall() => Physics2D.Raycast(wallCheck.position, Vector2.right * enemy.FacingDirection, config.wallCheckDistance, config.wallLayer);
     public Transform GetChaseTarget()
@@ -16,6 +23,9 @@ public class Enemy_Senses : MonoBehaviour
         Collider2D hit = Physics2D.OverlapCircle(attackPoint.position, config.chaseRange, config.targetLayer);
 
         if (!hit)
+            return null;
+
+        if (!IsInsideChaseZone(hit.transform.position.x))
             return null;
 
         Player player = hit.GetComponent<Player>();
@@ -36,6 +46,22 @@ public class Enemy_Senses : MonoBehaviour
         return Vector2.Distance(closest, attackPoint.position) <= config.meleeRange;
     }
 
+    private Bounds GetPatrolBounds()
+    {
+        Vector2 size = Vector2.Scale(patrolArea.size, patrolArea.transform.lossyScale);
+        Vector3 center = patrolArea.transform.TransformPoint(patrolArea.offset);
+        return new Bounds(center, new Vector3(Mathf.Abs(size.x), Mathf.Abs(size.y), 0.1f));
+    }
+
+    private bool IsInsideChaseZone(float x)
+    {
+        if (!HasPatrolArea)
+            return true;
+
+        Bounds b = GetPatrolBounds();
+        return x >= b.min.x - config.leashDistance && x <= b.max.x + config.leashDistance;
+    }
+
     private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;
@@ -49,5 +75,16 @@ public class Enemy_Senses : MonoBehaviour
 
         Gizmos.color = Color.magenta;
         Gizmos.DrawWireSphere(attackPoint.position, config.meleeRange);
+
+        if (patrolArea)
+        {
+            Bounds b = GetPatrolBounds();
+
+            Gizmos.color = Color.green;
+            Gizmos.DrawWireCube(b.center, b.size);
+
+            Gizmos.color = Color.cyan;
+            Gizmos.DrawWireCube(b.center, new Vector3(b.size.x + config.leashDistance * 2, b.size.y, b.size.z));
+        }
     }
 }

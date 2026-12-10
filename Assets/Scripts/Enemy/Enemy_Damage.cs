@@ -2,10 +2,10 @@ using UnityEngine;
 
 public class Enemy_Damage : MonoBehaviour
 {
-    [SerializeField] private Enemy enemy; 
+    [SerializeField] private Enemy enemy;
 
+    private bool isDead;
     public Health health;
-
     public float lifetime;
 
     private void OnEnable()
@@ -29,7 +29,12 @@ public class Enemy_Damage : MonoBehaviour
 
     void HandleDeath(Vector2 sourcePosition)
     {
-        enemy.StateMachine.ChangeState(new DeathState(enemy));
+        if (isDead)
+            return;
+        isDead = true;
+
+        int knockbackDir = transform.position.x > sourcePosition.x ? 1 : -1;
+        enemy.StateMachine.ChangeState(new DeathState(enemy, knockbackDir));
         Destroy(gameObject, lifetime);
     }
 }

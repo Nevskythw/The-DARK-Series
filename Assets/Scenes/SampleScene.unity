@@ -813,6 +813,7 @@ MonoBehaviour:
   groundCheck: {fileID: 867175355}
   wallCheck: {fileID: 306640273}
   attackPoint: {fileID: 550805852}
+  patrolArea: {fileID: 371231147}
 --- !u!95 &220756972
 Animator:
   serializedVersion: 7
@@ -1077,6 +1078,84 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 768244410}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &371231146
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 371231148}
+  - component: {fileID: 371231147}
+  m_Layer: 0
+  m_Name: HellBot PatrolArea
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!61 &371231147
+BoxCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371231146}
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_ForceSendLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ForceReceiveLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_ContactCaptureLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_CallbackLayers:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_CompositeOperation: 0
+  m_CompositeOrder: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0, y: 0}
+    oldSize: {x: 0, y: 0}
+    newSize: {x: 0, y: 0}
+    adaptiveTilingThreshold: 0
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Size: {x: 28, y: 1}
+  m_EdgeRadius: 0
+--- !u!4 &371231148
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371231146}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 55, y: -5, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!4 &463274271 stripped
@@ -2849,6 +2928,37 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!1 &1868187406
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1868187407}
+  m_Layer: 0
+  m_Name: ------PATROL AREAS------
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1868187407
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1868187406}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 71.67972, y: -1.88507, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1870606185
 GameObject:
   m_ObjectHideFlags: 0
@@ -2995,9 +3105,9 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 64
   isTouchingWall: 0
-  rollDuration: 0.4
+  rollDuration: 0.375
   rollSpeed: 7
-  rollStopDuration: 0.2
+  rollStopDuration: 0.225
   cameraComposer: {fileID: 508891496}
   cameraOffsetX: 1
   cameraOffsetSmoothTime: 0.5
@@ -3331,7 +3441,7 @@ PrefabInstance:
       objectReference: {fileID: 36607353}
     - target: {fileID: 8873163312933802253, guid: 9f1daa12d05a47540b7e233883155509, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0.1875
+      value: -0.8125
       objectReference: {fileID: 0}
     - target: {fileID: 8873163312933802253, guid: 9f1daa12d05a47540b7e233883155509, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3536,3 +3646,5 @@ SceneRoots:
   - {fileID: 149137455}
   - {fileID: 1870606188}
   - {fileID: 220756969}
+  - {fileID: 1868187407}
+  - {fileID: 371231148}
