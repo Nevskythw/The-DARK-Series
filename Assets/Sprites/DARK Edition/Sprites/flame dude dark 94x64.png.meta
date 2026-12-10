@@ -1,0 +1,1370 @@
+fileFormatVersion: 2
+guid: caba44551d2fabb4d9b58a39302cae2f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5542903607107738052
+    second: flame dude dark 94x64_0
+  - first:
+      213: 4847614617990585300
+    second: flame dude dark 94x64_1
+  - first:
+      213: 4647527771612209457
+    second: flame dude dark 94x64_2
+  - first:
+      213: 4883473891293643396
+    second: flame dude dark 94x64_3
+  - first:
+      213: 8532234505359920129
+    second: flame dude dark 94x64_4
+  - first:
+      213: 7101900607682042283
+    second: flame dude dark 94x64_5
+  - first:
+      213: 6027456814302235275
+    second: flame dude dark 94x64_6
+  - first:
+      213: 5484982964043444011
+    second: flame dude dark 94x64_7
+  - first:
+      213: 4542575728242942354
+    second: flame dude dark 94x64_8
+  - first:
+      213: -8535045379546267066
+    second: flame dude dark 94x64_9
+  - first:
+      213: 4675191041221641245
+    second: flame dude dark 94x64_10
+  - first:
+      213: 452422218724278342
+    second: flame dude dark 94x64_11
+  - first:
+      213: 5175329482549329680
+    second: flame dude dark 94x64_12
+  - first:
+      213: 5666289803645859484
+    second: flame dude dark 94x64_13
+  - first:
+      213: -5180574832976152803
+    second: flame dude dark 94x64_14
+  - first:
+      213: -6956495883069289879
+    second: flame dude dark 94x64_15
+  - first:
+      213: -7934004567686132902
+    second: flame dude dark 94x64_16
+  - first:
+      213: -2272866362698127324
+    second: flame dude dark 94x64_17
+  - first:
+      213: -6108370934259223391
+    second: flame dude dark 94x64_18
+  - first:
+      213: 5024326267493323862
+    second: flame dude dark 94x64_19
+  - first:
+      213: -2793022638331970668
+    second: flame dude dark 94x64_20
+  - first:
+      213: 2867863667318567116
+    second: flame dude dark 94x64_21
+  - first:
+      213: 2537659796215399702
+    second: flame dude dark 94x64_22
+  - first:
+      213: 1365004163893233535
+    second: flame dude dark 94x64_23
+  - first:
+      213: 5412580831258834102
+    second: flame dude dark 94x64_24
+  - first:
+      213: 7300541644765330978
+    second: flame dude dark 94x64_25
+  - first:
+      213: 8724031986521087868
+    second: flame dude dark 94x64_26
+  - first:
+      213: 7217515565778244630
+    second: flame dude dark 94x64_27
+  - first:
+      213: 2515992516918386436
+    second: flame dude dark 94x64_28
+  - first:
+      213: -713220961624328257
+    second: flame dude dark 94x64_29
+  - first:
+      213: -5160688540664172632
+    second: flame dude dark 94x64_30
+  - first:
+      213: 3825312092776550028
+    second: flame dude dark 94x64_31
+  - first:
+      213: 4646238293346895650
+    second: flame dude dark 94x64_32
+  - first:
+      213: -7377592875319034921
+    second: flame dude dark 94x64_33
+  - first:
+      213: 6944244717856665224
+    second: flame dude dark 94x64_34
+  - first:
+      213: -5881096726181232725
+    second: flame dude dark 94x64_35
+  - first:
+      213: 5144636188564693143
+    second: flame dude dark 94x64_36
+  - first:
+      213: 1885988893543144219
+    second: flame dude dark 94x64_37
+  - first:
+      213: 6418169161195276975
+    second: flame dude dark 94x64_38
+  - first:
+      213: -1402234560947165382
+    second: flame dude dark 94x64_39
+  - first:
+      213: 4300266041610497325
+    second: flame dude dark 94x64_40
+  - first:
+      213: -4185548239984160020
+    second: flame dude dark 94x64_41
+  - first:
+      213: 1715178066184184796
+    second: flame dude dark 94x64_42
+  - first:
+      213: 3019641387047641301
+    second: flame dude dark 94x64_43
+  - first:
+      213: -3578970100407623144
+    second: flame dude dark 94x64_44
+  - first:
+      213: -534138335096423606
+    second: flame dude dark 94x64_45
+  - first:
+      213: -7871531465424484807
+    second: flame dude dark 94x64_46
+  - first:
+      213: 6372829048138326337
+    second: flame dude dark 94x64_47
+  - first:
+      213: -7409371131120448668
+    second: flame dude dark 94x64_48
+  - first:
+      213: 8255698684355090500
+    second: flame dude dark 94x64_49
+  - first:
+      213: -2259836302561273117
+    second: flame dude dark 94x64_50
+  - first:
+      213: -1261582470747889372
+    second: flame dude dark 94x64_51
+  - first:
+      213: 6411698679973424469
+    second: flame dude dark 94x64_52
+  - first:
+      213: -7467129032367393846
+    second: flame dude dark 94x64_53
+  - first:
+      213: 7144573632142508112
+    second: flame dude dark 94x64_54
+  - first:
+      213: 2583290115374357476
+    second: flame dude dark 94x64_55
+  - first:
+      213: 3288024949862190942
+    second: flame dude dark 94x64_56
+  - first:
+      213: 6456240668563560717
+    second: flame dude dark 94x64_57
+  - first:
+      213: 3764431192052662101
+    second: flame dude dark 94x64_58
+  - first:
+      213: 8560184184389250197
+    second: flame dude dark 94x64_59
+  - first:
+      213: -2323439391143140342
+    second: flame dude dark 94x64_60
+  - first:
+      213: -3891934929669093441
+    second: flame dude dark 94x64_61
+  - first:
+      213: 1979800011672041909
+    second: flame dude dark 94x64_62
+  - first:
+      213: -6991461676057782043
+    second: flame dude dark 94x64_63
+  - first:
+      213: 1661087379429697625
+    second: flame dude dark 94x64_64
+  - first:
+      213: -1297845533093832225
+    second: flame dude dark 94x64_65
+  - first:
+      213: -7209392416286198460
+    second: flame dude dark 94x64_66
+  - first:
+      213: -3673737539596297342
+    second: flame dude dark 94x64_67
+  - first:
+      213: 1125127418308119778
+    second: flame dude dark 94x64_68
+  - first:
+      213: 2702155123954170498
+    second: flame dude dark 94x64_69
+  - first:
+      213: 3425344397669199543
+    second: flame dude dark 94x64_70
+  - first:
+      213: 6529036460462205283
+    second: flame dude dark 94x64_71
+  - first:
+      213: -9080689934737994398
+    second: flame dude dark 94x64_72
+  - first:
+      213: 2571940450646109231
+    second: flame dude dark 94x64_73
+  - first:
+      213: 2473473800206306082
+    second: flame dude dark 94x64_74
+  - first:
+      213: 1914843920638452356
+    second: flame dude dark 94x64_75
+  - first:
+      213: -4488359964564285383
+    second: flame dude dark 94x64_76
+  - first:
+      213: 7282317998448269739
+    second: flame dude dark 94x64_77
+  - first:
+      213: -1240335200528853242
+    second: flame dude dark 94x64_78
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: 4
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: flame dude dark 94x64_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c36ac127986a313b0800000000000000
+      internalID: -5542903607107738052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_1
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 320
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4dbd151bfcf264340800000000000000
+      internalID: 4847614617990585300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_2
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 320
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13165b672e55f7040800000000000000
+      internalID: 4647527771612209457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_3
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 320
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 482c37061a595c340800000000000000
+      internalID: 4883473891293643396
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_4
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 320
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10c0f40b316986670800000000000000
+      internalID: 8532234505359920129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_5
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 320
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba9d407a9f40f8260800000000000000
+      internalID: 7101900607682042283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8a0e7ba904d5a350800000000000000
+      internalID: 6027456814302235275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_7
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fe0e2f1f29e1c40800000000000000
+      internalID: 5484982964043444011
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_8
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2916b37ae887a0f30800000000000000
+      internalID: 4542575728242942354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_9
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6424e4aa27d6d8980800000000000000
+      internalID: -8535045379546267066
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_10
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d14ca155b7d91e040800000000000000
+      internalID: 4675191041221641245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_11
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6400e836c93574600800000000000000
+      internalID: 452422218724278342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_12
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01f75fa8eb672d740800000000000000
+      internalID: 5175329482549329680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_13
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 256
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c96babc1e84b2ae40800000000000000
+      internalID: 5666289803645859484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_14
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d17b02423a6ea18b0800000000000000
+      internalID: -5180574832976152803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_15
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 192
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96a0038f9df857f90800000000000000
+      internalID: -6956495883069289879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_16
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 192
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5bcdb0c1e0c4e190800000000000000
+      internalID: -7934004567686132902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_17
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 192
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 428a175d5182570e0800000000000000
+      internalID: -2272866362698127324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_18
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 192
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a47823bff4ba3ba0800000000000000
+      internalID: -6108370934259223391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_19
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 192
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6549a99ce1ef9b540800000000000000
+      internalID: 5024326267493323862
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49b399065b03d39d0800000000000000
+      internalID: -2793022638331970668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_21
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 128
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc0b5c29fc2bcc720800000000000000
+      internalID: 2867863667318567116
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_22
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 128
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615853ab324973320800000000000000
+      internalID: 2537659796215399702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_23
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 128
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7709c11e0871f210800000000000000
+      internalID: 1365004163893233535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_24
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 128
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b47545c6995d1b40800000000000000
+      internalID: 5412580831258834102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_25
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 128
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22efe2c22fbb05560800000000000000
+      internalID: 7300541644765330978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_26
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 128
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7f1cbdaedcf11970800000000000000
+      internalID: 8724031986521087868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6149013ca24c92460800000000000000
+      internalID: 7217515565778244630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_28
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 64
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40f16742dd99ae220800000000000000
+      internalID: 2515992516918386436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_29
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb7f40070512a16f0800000000000000
+      internalID: -713220961624328257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_30
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8af68416d1d8168b0800000000000000
+      internalID: -5160688540664172632
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_31
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c8ec3fcb41d361530800000000000000
+      internalID: 3825312092776550028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_32
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22742c86c11ca7040800000000000000
+      internalID: 4646238293346895650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_33
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dbf7293e568d9990800000000000000
+      internalID: -7377592875319034921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_34
+      rect:
+        serializedVersion: 2
+        x: 470
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88eaa3957c9ee5060800000000000000
+      internalID: 6944244717856665224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_35
+      rect:
+        serializedVersion: 2
+        x: 564
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baf314adfa5226ea0800000000000000
+      internalID: -5881096726181232725
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_36
+      rect:
+        serializedVersion: 2
+        x: 658
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790a4062b5b656740800000000000000
+      internalID: 5144636188564693143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_37
+      rect:
+        serializedVersion: 2
+        x: 752
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1b98f108e06c2a10800000000000000
+      internalID: 1885988893543144219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_38
+      rect:
+        serializedVersion: 2
+        x: 846
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faa4961e8dae11950800000000000000
+      internalID: 6418169161195276975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_39
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a37e7fe98134a8ce0800000000000000
+      internalID: -1402234560947165382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_40
+      rect:
+        serializedVersion: 2
+        x: 1034
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2d6ed95e2d9dab30800000000000000
+      internalID: 4300266041610497325
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_41
+      rect:
+        serializedVersion: 2
+        x: 1128
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce29b7d3d02f9e5c0800000000000000
+      internalID: -4185548239984160020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_42
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd323712d598dc710800000000000000
+      internalID: 1715178066184184796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: flame dude dark 94x64_43
+      rect:
+        serializedVersion: 2
+        x: 1316
+        y: 0
+        width: 94
+        height: 64
+      alignment: 9
+      pivot: {x: 0.25, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d0ea00c7dbe7e920800000000000000
+      internalID: 3019641387047641301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 733d3bc930d26b146a20726e7f9b6593
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":94.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.25,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":9,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      flame dude dark 94x64_0: -5542903607107738052
+      flame dude dark 94x64_1: 4847614617990585300
+      flame dude dark 94x64_10: 4675191041221641245
+      flame dude dark 94x64_11: 452422218724278342
+      flame dude dark 94x64_12: 5175329482549329680
+      flame dude dark 94x64_13: 5666289803645859484
+      flame dude dark 94x64_14: -5180574832976152803
+      flame dude dark 94x64_15: -6956495883069289879
+      flame dude dark 94x64_16: -7934004567686132902
+      flame dude dark 94x64_17: -2272866362698127324
+      flame dude dark 94x64_18: -6108370934259223391
+      flame dude dark 94x64_19: 5024326267493323862
+      flame dude dark 94x64_2: 4647527771612209457
+      flame dude dark 94x64_20: -2793022638331970668
+      flame dude dark 94x64_21: 2867863667318567116
+      flame dude dark 94x64_22: 2537659796215399702
+      flame dude dark 94x64_23: 1365004163893233535
+      flame dude dark 94x64_24: 5412580831258834102
+      flame dude dark 94x64_25: 7300541644765330978
+      flame dude dark 94x64_26: 8724031986521087868
+      flame dude dark 94x64_27: 7217515565778244630
+      flame dude dark 94x64_28: 2515992516918386436
+      flame dude dark 94x64_29: -713220961624328257
+      flame dude dark 94x64_3: 4883473891293643396
+      flame dude dark 94x64_30: -5160688540664172632
+      flame dude dark 94x64_31: 3825312092776550028
+      flame dude dark 94x64_32: 4646238293346895650
+      flame dude dark 94x64_33: -7377592875319034921
+      flame dude dark 94x64_34: 6944244717856665224
+      flame dude dark 94x64_35: -5881096726181232725
+      flame dude dark 94x64_36: 5144636188564693143
+      flame dude dark 94x64_37: 1885988893543144219
+      flame dude dark 94x64_38: 6418169161195276975
+      flame dude dark 94x64_39: -1402234560947165382
+      flame dude dark 94x64_4: 8532234505359920129
+      flame dude dark 94x64_40: 4300266041610497325
+      flame dude dark 94x64_41: -4185548239984160020
+      flame dude dark 94x64_42: 1715178066184184796
+      flame dude dark 94x64_43: 3019641387047641301
+      flame dude dark 94x64_5: 7101900607682042283
+      flame dude dark 94x64_6: 6027456814302235275
+      flame dude dark 94x64_7: 5484982964043444011
+      flame dude dark 94x64_8: 4542575728242942354
+      flame dude dark 94x64_9: -8535045379546267066
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
