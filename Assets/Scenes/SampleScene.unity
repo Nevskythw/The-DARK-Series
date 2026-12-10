@@ -398,6 +398,8 @@ GameObject:
   - component: {fileID: 130580637}
   - component: {fileID: 130580638}
   - component: {fileID: 130580639}
+  - component: {fileID: 130580640}
+  - component: {fileID: 130580641}
   m_Layer: 0
   m_Name: Sprite
   m_TagString: Untagged
@@ -522,6 +524,37 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 128
   player: {fileID: 1870606189}
+--- !u!114 &130580640
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 130580635}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 992eb60ad7baac74fb88aa19c88e52d5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Health
+  health: 0
+  maxHealth: 100
+--- !u!114 &130580641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 130580635}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 067a246f15ceb7642863b4d3961360d0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Damage
+  player: {fileID: 1870606189}
+  health: {fileID: 130580640}
+  knockbackForce: 20
+  knockbackDuration: 0.2
+  lifetime: 2
 --- !u!1 &149137454
 GameObject:
   m_ObjectHideFlags: 0
@@ -2830,7 +2863,6 @@ GameObject:
   - component: {fileID: 1870606187}
   - component: {fileID: 1870606186}
   - component: {fileID: 1870606189}
-  - component: {fileID: 1870606191}
   m_Layer: 8
   m_Name: Player
   m_TagString: Player
@@ -2934,6 +2966,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   combat: {fileID: 130580639}
+  damage: {fileID: 130580641}
   rb: {fileID: 1870606187}
   playerInput: {fileID: 1870606190}
   anim: {fileID: 130580638}
@@ -2999,20 +3032,6 @@ MonoBehaviour:
   m_DefaultActionMap: 
   m_SplitScreenIndex: -1
   m_Camera: {fileID: 0}
---- !u!114 &1870606191
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1870606185}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 992eb60ad7baac74fb88aa19c88e52d5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Health
-  health: 10
-  maxHealth: 10
 --- !u!1 &1913810974
 GameObject:
   m_ObjectHideFlags: 0

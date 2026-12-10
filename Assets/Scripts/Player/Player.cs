@@ -10,6 +10,7 @@ public class Player : MonoBehaviour
     [NonSerialized] public PlayerIdleState idleState;
     [NonSerialized] public PlayerJumpState jumpState;
     [NonSerialized] public PlayerMoveState moveState;
+    [NonSerialized] public PlayerDamagedState damagedState;
     [NonSerialized] public PlayerRollState rollState;
     [NonSerialized] public PlayerAttackState attackState;
     [NonSerialized] public PlayerWallJumpState wallJumpState;
@@ -17,6 +18,7 @@ public class Player : MonoBehaviour
 
     [Header("Core Components")]
     public Combat combat;
+    public Damage damage;
 
     [Header("Components")]
     public Rigidbody2D rb;
@@ -72,6 +74,7 @@ public class Player : MonoBehaviour
         idleState = new PlayerIdleState(this);
         jumpState = new PlayerJumpState(this);
         moveState = new PlayerMoveState(this);
+        damagedState = new PlayerDamagedState(this);
         rollState = new PlayerRollState(this);
         attackState = new PlayerAttackState(this);
         wallJumpState = new PlayerWallJumpState(this);

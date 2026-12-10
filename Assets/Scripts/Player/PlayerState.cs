@@ -6,6 +6,7 @@ public abstract class PlayerState
     protected Animator anim;
     protected Rigidbody2D rb;
     protected Combat combat;
+    protected Damage damage;
 
     protected bool JumpPressed { get => player.jumpPressed; set => player.jumpPressed = value; }
     protected bool JumpReleased { get => player.jumpReleased; set => player.jumpReleased = value; }
@@ -20,6 +21,7 @@ public abstract class PlayerState
         this.anim = player.anim;
         this.rb = player.rb;
         combat = player.combat;
+        damage = player.damage;
     }
 
     public virtual void Enter() { }
