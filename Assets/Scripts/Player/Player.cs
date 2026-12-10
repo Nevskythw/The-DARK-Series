@@ -59,8 +59,6 @@ public class Player : MonoBehaviour
     public float rollSpeed = 7;
     public float rollStopDuration = .15f;
 
-    private bool isRolling;
-
     [Header("Camera")]
     public CinemachinePositionComposer cameraComposer;
     public float cameraOffsetX = 1f;

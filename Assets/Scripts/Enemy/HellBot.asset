@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bcc34fe07dc247942a479ec9f51a7131, type: 3}
   m_Name: HellBot
   m_EditorClassIdentifier: Assembly-CSharp::EnemyConfig
-  turnThreshold: 0.7
+  turnThreshold: 1.1
   patrolSpeed: 2
   groundCheckDistance: 0.3
   wallCheckDistance: 0.5
@@ -27,8 +27,8 @@ MonoBehaviour:
   targetLayer:
     serializedVersion: 2
     m_Bits: 256
-  meleeRange: 1.125
+  meleeRange: 0.8125
   meleeDamage: 2
   meleeCooldown: 1.25
-  knockbackDuration: 0.1
+  knockbackDuration: 0.2
   knockbackForce: 7

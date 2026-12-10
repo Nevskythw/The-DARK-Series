@@ -27,7 +27,8 @@ public class DamagedState : State
         {
             rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
 
-            stateMachine.ChangeState(new IdleState(enemy));
+            if(!senses.IsAtCliff())
+                stateMachine.ChangeState(new IdleState(enemy));
         }
     }
 }
