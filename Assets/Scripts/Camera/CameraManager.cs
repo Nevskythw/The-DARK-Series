@@ -26,6 +26,8 @@ public class CameraManager : MonoBehaviour
 
     private Vector2 startingTrackedObjectOffset;
 
+    private CinemachineConfiner2D confiner;
+
     private void Awake()
     {
         if (instance == null)
@@ -44,6 +46,12 @@ public class CameraManager : MonoBehaviour
         normYPanAmount = positionComposer.Damping.y;
 
         startingTrackedObjectOffset = positionComposer.TargetOffset;
+        confiner = currentCamera.GetComponent<CinemachineConfiner2D>();
+    }
+
+    public void SetConfiner(Collider2D newConfiner)
+    {
+        confiner.BoundingShape2D = newConfiner;
     }
 
     public void LerpYDamping(bool isPlayerFalling)
