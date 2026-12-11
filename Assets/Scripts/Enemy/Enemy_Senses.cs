@@ -1,3 +1,4 @@
+using Unity.VisualScripting;
 using UnityEngine;
 
 public class Enemy_Senses : MonoBehaviour
@@ -6,7 +7,7 @@ public class Enemy_Senses : MonoBehaviour
     [SerializeField] private EnemyConfig config;
 
     [SerializeField] private Transform groundCheck;
-    [SerializeField] private Transform wallCheck;
+    [SerializeField] private Transform[] wallChecks;
     [SerializeField] private Transform attackPoint;
 
     [Header("Patrolling Area")]
@@ -17,7 +18,19 @@ public class Enemy_Senses : MonoBehaviour
     public float PatrolMaxX => GetPatrolBounds().max.x;
 
     public bool IsAtCliff() => !Physics2D.Raycast(groundCheck.position, Vector2.down, config.groundCheckDistance, config.groundLayer);
-    public bool IsHittingWall() => Physics2D.Raycast(wallCheck.position, Vector2.right * enemy.FacingDirection, config.wallCheckDistance, config.wallLayer);
+    public bool IsHittingWall()
+    {
+        Vector2 dir = Vector2.right * enemy.FacingDirection;
+        foreach(Transform check in wallChecks)
+        {
+            bool hitWall = Physics2D.Raycast(check.position, dir, config.wallCheckDistance, config.wallLayer);
+            if (hitWall)
+                return true;
+        }
+        return false;
+    }
+
+
     public Transform GetChaseTarget()
     {
         Collider2D hit = Physics2D.OverlapCircle(attackPoint.position, config.chaseRange, config.targetLayer);
@@ -68,7 +81,11 @@ public class Enemy_Senses : MonoBehaviour
         Gizmos.DrawLine(groundCheck.position, groundCheck.position + Vector3.down * config.groundCheckDistance);
 
         Gizmos.color = Color.blue;
-        Gizmos.DrawLine(wallCheck.position, wallCheck.position + Vector3.right * enemy.FacingDirection * config.wallCheckDistance);
+        Vector3 dir = Vector3.right * enemy.FacingDirection;
+        foreach (Transform check in wallChecks)
+        {
+            Gizmos.DrawLine(check.position, check.position + dir * config.wallCheckDistance);
+        }
 
         Gizmos.color = Color.red;
         Gizmos.DrawWireSphere(attackPoint.position, config.chaseRange);
