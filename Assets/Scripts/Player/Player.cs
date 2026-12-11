@@ -62,14 +62,6 @@ public class Player : MonoBehaviour
     public float rollSpeed = 7;
     public float rollStopDuration = .15f;
 
-    [Header("Camera")]
-    public CinemachinePositionComposer cameraComposer;
-    public float cameraOffsetX = 1f;
-    public float cameraOffsetSmoothTime = 0.5f;
-    private float fallSpeedYDampingChangeThreshold;
-
-    private float targetCameraOffsetX;
-
     private void Awake()
     {
         idleState = new PlayerIdleState(this);
@@ -88,10 +80,6 @@ public class Player : MonoBehaviour
         rb.gravityScale = normalGravity;
 
         ChangeState(idleState);
-
-        targetCameraOffsetX = cameraOffsetX * facingDirection;
-
-        fallSpeedYDampingChangeThreshold = CameraManager.instance.fallSpeedYDampingChangeThreshold;
     }
 
     private void Update()
@@ -102,20 +90,6 @@ public class Player : MonoBehaviour
             Flip();
 
         HandleAnimations();
-
-        HandleCameraOffset();
-
-        if (rb.linearVelocity.y < fallSpeedYDampingChangeThreshold && !CameraManager.instance.IsLerpingYDamping && !CameraManager.instance.LerpedFromPlayerFalling)
-        {
-            CameraManager.instance.LerpYDamping(true);
-        }
-
-        if (rb.linearVelocity.y >= 0 && !CameraManager.instance.IsLerpingYDamping && CameraManager.instance.LerpedFromPlayerFalling)
-        {
-            CameraManager.instance.LerpedFromPlayerFalling = false;
-
-            CameraManager.instance.LerpYDamping(false);
-        }
     }
 
     private void FixedUpdate()
@@ -169,29 +143,14 @@ public class Player : MonoBehaviour
         if (moveInput.x > .1f)
         {
             facingDirection = 1;
-            targetCameraOffsetX = cameraOffsetX;
         }
 
         else if (moveInput.x < -.1f)
         {
             facingDirection = -1;
-            targetCameraOffsetX = -cameraOffsetX;
         }
 
         transform.localScale = new Vector3(facingDirection, 1, 1);
-    }
-
-    void HandleCameraOffset()
-    {
-        Vector3 currentOffset = cameraComposer.TargetOffset;
-
-        currentOffset.x = Mathf.Lerp(
-            currentOffset.x,
-            targetCameraOffsetX,
-            Time.deltaTime / cameraOffsetSmoothTime
-        );
-
-        cameraComposer.TargetOffset = currentOffset;
     }
 
     public void AttackAnimationFinished()

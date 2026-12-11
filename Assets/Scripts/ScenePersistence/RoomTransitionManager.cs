@@ -43,7 +43,7 @@ public class RoomTransitionManager : MonoBehaviour
         SpawnPoint[] spawns = FindObjectsByType<SpawnPoint>();
         SpawnPoint spawnToUse = spawns[0];
 
-        if (!string.IsNullOrEmpty(currentRoom))
+        if (!string.IsNullOrEmpty(spawnID))
         {
             foreach(SpawnPoint spawn in spawns)
             {
