@@ -14,13 +14,16 @@ public class Parallax : MonoBehaviour
     public Transform camTransform;
     private Vector3 lastCameraPosition;
 
-    void Start()
+    public void Initialize(Transform camera)
     {
+        camTransform = camera;
         lastCameraPosition = camTransform.position;
     }
 
-    void Update()
+    void LateUpdate()
     {
+        if (!camTransform)
+            return;
         Vector3 cameraDelta = camTransform.position - lastCameraPosition;
 
         foreach(ParallaxLayer layer in layers)

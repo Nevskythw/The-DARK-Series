@@ -653,7 +653,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineConfiner2D
   BoundingShape2D: {fileID: 0}
-  Damping: 0.5
+  Damping: 2
   SlowingDistance: 5
   OversizeWindow:
     Enabled: 0
@@ -669,7 +669,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 901290396}
-  - component: {fileID: 901290398}
   - component: {fileID: 901290397}
   m_Layer: 0
   m_Name: '[Camera]'
@@ -709,30 +708,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraManager
   vCam: {fileID: 564995517}
---- !u!114 &901290398
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 901290395}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 61a9c9553ef259943b52a00fbedf63b2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Parallax
-  layers:
-  - layer: {fileID: 0}
-    parallaxFactor: 1
-  - layer: {fileID: 0}
-    parallaxFactor: 0.9
-  - layer: {fileID: 0}
-    parallaxFactor: 0.8
-  - layer: {fileID: 0}
-    parallaxFactor: 0.7
-  - layer: {fileID: 0}
-    parallaxFactor: 0.6
-  camTransform: {fileID: 0}
+  camTransform: {fileID: 519420032}
 --- !u!1 &1021229609
 GameObject:
   m_ObjectHideFlags: 0

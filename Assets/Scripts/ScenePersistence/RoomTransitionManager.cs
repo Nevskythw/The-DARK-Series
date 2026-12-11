@@ -7,6 +7,7 @@ public class RoomTransitionManager : MonoBehaviour
     [SerializeField] private SceneFader screenFader;
     [SerializeField] private CameraManager camManager;
     private string currentRoom = "";
+    private bool isTransitioning;
 
     void Start()
     {
@@ -15,12 +16,21 @@ public class RoomTransitionManager : MonoBehaviour
 
     public void EnterRoom(string sceneName, string spawnID)
     {
+        if (isTransitioning)
+            return;
         StartCoroutine(Transition(sceneName, spawnID));
     }
 
     private IEnumerator Transition(string sceneName, string spawnID)
     {
-        yield return screenFader.Fade(0f, 1f, 0.5f);
+        isTransitioning = true;
+
+        Player player = ServiceLocator.Get<Player>();
+        player.isControlLocked = true;
+
+        if (!string.IsNullOrEmpty(spawnID))
+            yield return screenFader.Fade(0f, 1f, 0.5f);
+
         if (!string.IsNullOrEmpty(currentRoom))
         {
             yield return SceneManager.UnloadSceneAsync(currentRoom);
@@ -33,33 +43,42 @@ public class RoomTransitionManager : MonoBehaviour
             SceneManager.SetActiveScene(newScene);
 
         currentRoom = SceneManager.GetActiveScene().name;
-        SetupRoom(spawnID);
-        SetupCameraConfiner();
-        yield return screenFader.Fade(1f, 0f, 1f);
-    }
 
-    private void SetupRoom(string spawnID)
-    {
-        SpawnPoint[] spawns = FindObjectsByType<SpawnPoint>();
-        SpawnPoint spawnToUse = spawns[0];
+        yield return null;
+        RoomService service = ServiceLocator.Get<RoomService>();
 
+        SetupRoom(service, spawnID);
+        SetupCameraConfiner(service);
+        ResetParallax(service);
+
+        isTransitioning = false;
+        player.isControlLocked = false;
+
+        yield return new WaitForSeconds(.5f);
         if (!string.IsNullOrEmpty(spawnID))
-        {
-            foreach(SpawnPoint spawn in spawns)
-            {
-                if(spawn.spawnID == spawnID)
-                {
-                    spawnToUse = spawn;
-                    transform.position = spawnToUse.transform.position;
-                    break;
-                }
-            }
-        }
+            yield return screenFader.Fade(1f, 0f, 1f);
     }
 
-    private void SetupCameraConfiner()
+    private void SetupRoom(RoomService service, string spawnID)
     {
-        CameraConfinerProvider provider = FindAnyObjectByType<CameraConfinerProvider>();
-        camManager.SetConfiner(provider.confiner);
+        if (string.IsNullOrEmpty(spawnID))
+            return;
+
+        SpawnPoint spawnToUse = service.GetSpawn(spawnID);
+
+        if(spawnToUse != null)
+            transform.position = spawnToUse.transform.position;
+    }
+
+    private void SetupCameraConfiner(RoomService service)
+    {
+        if(service.provider != null)
+            camManager.SetConfiner(service.provider.confiner);
+    }
+
+    private void ResetParallax(RoomService service)
+    {
+        if (service.parallax != null)
+            service.parallax.Initialize(camManager.transform);
     }
 }

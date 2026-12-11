@@ -5,6 +5,8 @@ using UnityEngine.InputSystem;
 
 public class Player : MonoBehaviour
 {
+    public bool isControlLocked;
+
     [NonSerialized] public PlayerState currentState;
 
     [NonSerialized] public PlayerIdleState idleState;
@@ -64,6 +66,7 @@ public class Player : MonoBehaviour
 
     private void Awake()
     {
+        ServiceLocator.Registe<Player>(this);
         idleState = new PlayerIdleState(this);
         jumpState = new PlayerJumpState(this);
         moveState = new PlayerMoveState(this);
@@ -160,6 +163,11 @@ public class Player : MonoBehaviour
 
     public void OnMove(InputValue value)
     {
+        if (isControlLocked)
+        {
+            moveInput = Vector2.zero;
+            return;
+        }
         moveInput = value.Get<Vector2>();
     }
 
@@ -170,11 +178,15 @@ public class Player : MonoBehaviour
 
     public void OnAttack(InputValue value)
     {
+        if (isControlLocked)
+            return;
         attackPressed = value.isPressed;
     }
 
     public void OnJump(InputValue value)
     {
+        if (isControlLocked)
+            return;
         if (value.isPressed)
         {
             if(isGrounded || isTouchingWall)
