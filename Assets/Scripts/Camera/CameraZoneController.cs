@@ -18,6 +18,8 @@ public class CameraZoneController : MonoBehaviour
     private float lockedY;
     private float lockSpeed = 18f;
 
+    private CinemachinePositionComposer composer;
+
     private void Awake()
     {
         ServiceLocator.Registe<CameraZoneController>(this);
@@ -28,6 +30,8 @@ public class CameraZoneController : MonoBehaviour
 
     private void Start()
     {
+        composer = vCam.GetComponent<CinemachinePositionComposer>();
+
         Player p = ServiceLocator.Get<Player>();
         if (p)
             player = p.transform;
@@ -95,8 +99,9 @@ public class CameraZoneController : MonoBehaviour
         }
 
         Vector2 p = player.position;
-        float targetX = lockX ? lockedX : p.x;
-        float targetY = lockY ? lockedY : p.y;
+        Vector3 offset = composer ? composer.TargetOffset : Vector3.zero;
+        float targetX = lockX ? lockedX - offset.x : p.x;
+        float targetY = lockY ? lockedY - offset.y : p.y;
 
         if (instant)
         {

@@ -494,7 +494,7 @@ Transform:
   m_GameObject: {fileID: 519420028}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -15.16, y: 1.5000002, z: -10}
+  m_LocalPosition: {x: -15.16, y: 5.4374995, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -560,7 +560,7 @@ Transform:
   m_GameObject: {fileID: 564995514}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -15.16, y: 1.5000002, z: -10}
+  m_LocalPosition: {x: -15.16, y: 5.4374995, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -583,20 +583,20 @@ MonoBehaviour:
   Composition:
     ScreenPosition: {x: 0, y: 0}
     DeadZone:
-      Enabled: 1
-      Size: {x: 0.1, y: 0.35}
+      Enabled: 0
+      Size: {x: 0.1, y: 0.1}
     HardLimits:
       Enabled: 1
       Size: {x: 0.4, y: 0.6}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
-  TargetOffset: {x: 0, y: 1.5, z: 0}
+  TargetOffset: {x: 0, y: 5.4375, z: 0}
   Damping: {x: 0.6, y: 0.8, z: 1}
   Lookahead:
     Enabled: 1
     Time: 0.2
     Smoothing: 5
-    IgnoreY: 0
+    IgnoreY: 1
 --- !u!114 &564995517
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -723,6 +723,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraZoneController
   vCam: {fileID: 564995517}
+  catchUpSpeed: 30
 --- !u!1 &1021229609
 GameObject:
   m_ObjectHideFlags: 0

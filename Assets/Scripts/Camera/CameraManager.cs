@@ -17,5 +17,7 @@ public class CameraManager : MonoBehaviour
     public void SetConfiner(Collider2D newConfiner)
     {
         confiner.BoundingShape2D = newConfiner;
+        confiner.enabled = newConfiner != null;
+        confiner.InvalidateBoundingShapeCache();
     }
 }

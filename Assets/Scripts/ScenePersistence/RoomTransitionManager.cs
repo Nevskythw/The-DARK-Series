@@ -77,8 +77,8 @@ public class RoomTransitionManager : MonoBehaviour
 
     private void SetupCameraConfiner(RoomService service)
     {
-        if(service.provider != null)
-            camManager.SetConfiner(service.provider.confiner);
+        Collider2D shape = service.provider != null ? service.provider.confiner : null;
+        camManager.SetConfiner(shape);
     }
 
     private void ResetParallax(RoomService service)
