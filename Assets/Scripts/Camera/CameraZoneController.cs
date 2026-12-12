@@ -6,16 +6,17 @@ public class CameraZoneController : MonoBehaviour
 {
     [SerializeField] private CinemachineCamera vCam;
 
+    [SerializeField] private float catchUpSpeed = 30f;
+
     private Transform player;
     private Transform proxy;
+    private Vector2 proxyPos;
 
     private readonly List<CameraZone> active = new List<CameraZone>();
 
-    private float weightX;   // 0 = follow the player, 1 = locked
-    private float weightY;
     private float lockedX;
     private float lockedY;
-    private float blendTime = 0.6f;
+    private float lockSpeed = 18f;
 
     private void Awake()
     {
@@ -32,7 +33,10 @@ public class CameraZoneController : MonoBehaviour
             player = p.transform;
 
         if (player)
-            proxy.position = player.position;
+        {
+            proxyPos = player.position;
+            proxy.position = proxyPos;
+        }
 
         vCam.Follow = proxy;
     }
@@ -48,7 +52,7 @@ public class CameraZoneController : MonoBehaviour
         active.Remove(zone);
     }
 
-    // Call after teleporting the player (room change) so the camera does not glide.
+    // Call after teleporting the player (room change) so the camera does not slide.
     public void SnapNow()
     {
         Tick(true);
@@ -70,7 +74,7 @@ public class CameraZoneController : MonoBehaviour
         if (zone)
         {
             Vector2 a = zone.AnchorPosition;
-            blendTime = zone.blendTime;
+            lockSpeed = zone.blendSpeed;
 
             switch (zone.mode)
             {
@@ -90,15 +94,24 @@ public class CameraZoneController : MonoBehaviour
             }
         }
 
-        float step = instant ? 1f : Time.deltaTime / Mathf.Max(0.01f, blendTime);
-        weightX = Mathf.MoveTowards(weightX, lockX ? 1f : 0f, step);
-        weightY = Mathf.MoveTowards(weightY, lockY ? 1f : 0f, step);
-
         Vector2 p = player.position;
-        float x = Mathf.Lerp(p.x, lockedX, Mathf.SmoothStep(0f, 1f, weightX));
-        float y = Mathf.Lerp(p.y, lockedY, Mathf.SmoothStep(0f, 1f, weightY));
+        float targetX = lockX ? lockedX : p.x;
+        float targetY = lockY ? lockedY : p.y;
 
-        proxy.position = new Vector3(x, y, 0f);
+        if (instant)
+        {
+            proxyPos = new Vector2(targetX, targetY);
+        }
+        else
+        {
+            float speedX = (lockX ? lockSpeed : catchUpSpeed) * Time.deltaTime;
+            float speedY = (lockY ? lockSpeed : catchUpSpeed) * Time.deltaTime;
+
+            proxyPos.x = Mathf.MoveTowards(proxyPos.x, targetX, speedX);
+            proxyPos.y = Mathf.MoveTowards(proxyPos.y, targetY, speedY);
+        }
+
+        proxy.position = new Vector3(proxyPos.x, proxyPos.y, 0f);
     }
 
     private CameraZone GetTopZone()

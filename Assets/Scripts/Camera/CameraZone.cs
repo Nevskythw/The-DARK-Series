@@ -13,14 +13,11 @@ public class CameraZone : MonoBehaviour
 {
     public CameraZoneMode mode = CameraZoneMode.LockX;
 
-    [Tooltip("Higher wins when zones overlap. Equal priority: the one entered last wins.")]
     public int priority;
 
-    [Tooltip("LockX uses its X, LockY uses its Y, Static uses both. Empty = this object's position.")]
     public Transform anchor;
 
-    [Tooltip("Seconds to blend into this zone.")]
-    public float blendTime = 0.6f;
+    public float blendSpeed = 18f;
 
     public Vector2 AnchorPosition => anchor ? (Vector2)anchor.position : (Vector2)transform.position;
 
