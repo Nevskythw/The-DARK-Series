@@ -591,11 +591,11 @@ MonoBehaviour:
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
   TargetOffset: {x: 0, y: 5.4375, z: 0}
-  Damping: {x: 0.6, y: 0.8, z: 1}
+  Damping: {x: 0.35, y: 0.8, z: 1}
   Lookahead:
-    Enabled: 1
-    Time: 0.2
-    Smoothing: 5
+    Enabled: 0
+    Time: 0.1
+    Smoothing: 15
     IgnoreY: 1
 --- !u!114 &564995517
 MonoBehaviour:
