@@ -48,6 +48,11 @@ public class RoomTransitionManager : MonoBehaviour
         RoomService service = ServiceLocator.Get<RoomService>();
 
         SetupRoom(service, spawnID);
+
+        yield return new WaitForFixedUpdate();
+        CameraZoneController zones = ServiceLocator.Get<CameraZoneController>();
+        if (zones) zones.SnapNow();
+
         SetupCameraConfiner(service);
         ResetParallax(service);
 

@@ -13,7 +13,7 @@ public class PlayerWallJumpState : PlayerState
         Debug.Log("WALL JUMP ENTER");
 
         rb.linearVelocity = Vector2.zero;
-        rb.linearVelocity = new Vector2(-player.facingDirection * horizontalJumpPercent, 1f) * player.jumpForce;
+        rb.linearVelocity = new Vector2(-player.facingDirection * horizontalJumpPercent, 1f) * player.wallJumpForce;
 
         JumpPressed = false;
         JumpReleased = false;

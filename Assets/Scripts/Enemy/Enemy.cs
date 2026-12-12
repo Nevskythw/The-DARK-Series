@@ -13,7 +13,11 @@ public class Enemy : MonoBehaviour
     public Enemy_Combat Combat { get; private set; }
     public StateMachine StateMachine { get; private set; }
 
-    private void Awake()
+    public virtual bool IsFlying => false;
+    public virtual State GetInitialState() => new PatrolState(this);
+    public virtual State GetIdleState() => new IdleState(this);
+
+    protected virtual void Awake()
     {
         RB = GetComponent<Rigidbody2D>();
         Anim = GetComponent<Animator>();
@@ -24,7 +28,7 @@ public class Enemy : MonoBehaviour
 
     private void Start()
     {
-        StateMachine.Initialize(new PatrolState(this));
+        StateMachine.Initialize(GetInitialState());
     }
 
     private void Update() => StateMachine.CurrentState?.Update();

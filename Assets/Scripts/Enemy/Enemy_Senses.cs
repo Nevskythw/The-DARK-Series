@@ -75,6 +75,20 @@ public class Enemy_Senses : MonoBehaviour
         return x >= b.min.x - config.leashDistance && x <= b.max.x + config.leashDistance;
     }
 
+    public Vector2 GetFlyGoal(Transform target, int side)
+    {
+        Collider2D col = target.GetComponent<Collider2D>();
+        float feetY = col ? col.bounds.min.y : target.position.y;
+        return new Vector2(target.position.x + side * config.hoverSideDistance, feetY + config.hoverHeight);
+    }
+
+    public float DistanceTo(Transform target)
+    {
+        Collider2D col = target.GetComponent<Collider2D>();
+        Vector2 closest = col ? col.ClosestPoint(attackPoint.position) : (Vector2)target.position;
+        return Vector2.Distance(closest, attackPoint.position);
+    }
+
     private void OnDrawGizmosSelected()
     {
         Gizmos.color = Color.yellow;

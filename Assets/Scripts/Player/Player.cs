@@ -33,6 +33,7 @@ public class Player : MonoBehaviour
     public float walkSpeed;
     public float runSpeed;
     public float jumpForce;
+    public float wallJumpForce;
     public float jumpCutMultiplier;
     public float normalGravity;
     public float jumpGravity;

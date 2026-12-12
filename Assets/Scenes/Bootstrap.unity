@@ -584,17 +584,17 @@ MonoBehaviour:
     ScreenPosition: {x: 0, y: 0}
     DeadZone:
       Enabled: 1
-      Size: {x: 0.2, y: 0.2}
+      Size: {x: 0.1, y: 0.35}
     HardLimits:
-      Enabled: 0
-      Size: {x: 0.2, y: 0.2}
+      Enabled: 1
+      Size: {x: 0.4, y: 0.6}
       Offset: {x: 0, y: 0}
   CenterOnActivate: 1
   TargetOffset: {x: 0, y: 1.5, z: 0}
-  Damping: {x: 1, y: 1, z: 1}
+  Damping: {x: 0.6, y: 0.8, z: 1}
   Lookahead:
     Enabled: 1
-    Time: 1
+    Time: 0.2
     Smoothing: 5
     IgnoreY: 0
 --- !u!114 &564995517
@@ -653,7 +653,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Unity.Cinemachine::Unity.Cinemachine.CinemachineConfiner2D
   BoundingShape2D: {fileID: 0}
-  Damping: 2
+  Damping: 0.5
   SlowingDistance: 5
   OversizeWindow:
     Enabled: 0
@@ -670,6 +670,7 @@ GameObject:
   m_Component:
   - component: {fileID: 901290396}
   - component: {fileID: 901290397}
+  - component: {fileID: 901290398}
   m_Layer: 0
   m_Name: '[Camera]'
   m_TagString: Untagged
@@ -709,6 +710,19 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::CameraManager
   vCam: {fileID: 564995517}
   camTransform: {fileID: 519420032}
+--- !u!114 &901290398
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 901290395}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de5def2862299bd4d8479325c86418cf, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CameraZoneController
+  vCam: {fileID: 564995517}
 --- !u!1 &1021229609
 GameObject:
   m_ObjectHideFlags: 0
@@ -918,6 +932,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: caab619c0423f6343866617802a795a9, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
+  isControlLocked: 0
   combat: {fileID: 130580639}
   damage: {fileID: 130580641}
   rb: {fileID: 1870606187}
@@ -927,6 +942,7 @@ MonoBehaviour:
   walkSpeed: 4
   runSpeed: 8
   jumpForce: 14
+  wallJumpForce: 16
   jumpCutMultiplier: 0.5
   normalGravity: 3
   jumpGravity: 3

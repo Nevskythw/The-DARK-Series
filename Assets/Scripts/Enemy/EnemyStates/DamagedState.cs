@@ -17,18 +17,19 @@ public class DamagedState : State
         base.Enter();
 
         knockbackDuration = config.knockbackDuration;
-        rb.linearVelocity = new Vector2(knockbackVelocity, rb.linearVelocity.y);
+        float y = config.knockbackUpForce > 0 ? config.knockbackUpForce : rb.linearVelocity.y;
+        rb.linearVelocity = new Vector2(knockbackVelocity, y);
     }
 
     public override void FixedUpdate()
     {
         knockbackDuration -= Time.fixedDeltaTime;
-        if(knockbackDuration <= 0)
+        if (knockbackDuration <= 0)
         {
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            rb.linearVelocity = enemy.IsFlying ? Vector2.zero : new Vector2(0, rb.linearVelocity.y);
 
-            if(!senses.IsAtCliff())
-                stateMachine.ChangeState(new IdleState(enemy));
+            if (enemy.IsFlying || !senses.IsAtCliff())
+                stateMachine.ChangeState(enemy.GetIdleState());
         }
     }
 }

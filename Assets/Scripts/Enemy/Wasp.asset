@@ -22,7 +22,7 @@ MonoBehaviour:
   wallLayer:
     serializedVersion: 2
     m_Bits: 64
-  chaseSpeed: 3
+  chaseSpeed: 4
   chaseRange: 7.5
   targetLayer:
     serializedVersion: 2
@@ -32,4 +32,14 @@ MonoBehaviour:
   meleeDamage: 2
   meleeCooldown: 1.25
   knockbackDuration: 0.2
-  knockbackForce: 7
+  knockbackForce: 6
+  knockbackUpForce: 3
+  flyAcceleration: 25
+  hoverSideDistance: 1.5
+  hoverHeight: 1
+  arriveRadius: 0.1
+  attackStartRange: 2
+  lungeDelay: 0.1
+  lungeDuration: 0.2
+  lungeSpeed: 9
+  deathGravityScale: 2

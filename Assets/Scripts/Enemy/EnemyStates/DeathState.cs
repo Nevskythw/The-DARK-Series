@@ -18,7 +18,8 @@ public class DeathState : State
         base.Enter();
 
         knockbackTimer = config.knockbackDuration;
-        rb.linearVelocity = new Vector2(knockbackVelocity, rb.linearVelocity.y);
+        float y = config.knockbackUpForce > 0 ? config.knockbackUpForce : rb.linearVelocity.y;
+        rb.linearVelocity = new Vector2(knockbackVelocity, y);
     }
 
     public override void FixedUpdate()
@@ -30,7 +31,10 @@ public class DeathState : State
 
         if (knockbackTimer <= 0)
         {
-            rb.linearVelocity = new Vector2(0, rb.linearVelocity.y);
+            rb.linearVelocity = enemy.IsFlying ? Vector2.zero : new Vector2(0, rb.linearVelocity.y);
+
+            if (enemy.IsFlying || !senses.IsAtCliff())
+                stateMachine.ChangeState(enemy.GetIdleState());
             knockbackFinished = true;
         }
     }
